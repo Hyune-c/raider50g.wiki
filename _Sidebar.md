@@ -1,0 +1,2 @@
+- Work Log
+  - [#1](https://github.com/Hyune-c/raider50g/wiki/Work-Log-%231)
