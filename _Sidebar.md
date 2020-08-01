@@ -1,2 +1,6 @@
 - Work Log
   - [#1](https://github.com/Hyune-c/raider50g/wiki/Work-Log-%231)
+  - [#2](https://github.com/Hyune-c/raider50g/wiki/Work-Log-%232)
+  - [#3](https://github.com/Hyune-c/raider50g/wiki/Work-Log-%233)
+  - [#4](https://github.com/Hyune-c/raider50g/wiki/Work-Log-%234)
+  - [#5](https://github.com/Hyune-c/raider50g/wiki/Work-Log-%235)
