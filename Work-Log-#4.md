@@ -34,7 +34,9 @@
 일단 일주일 정도 돌려보면서 리팩토링과 문제점을 궁리해보겠습니다
 
 - Bot 을 통해 게시된 예약 리스트
-![예약 리스트 샘플](https://github.com/Hyune-c/TIL/blob/master/image/2020-07-04-23-35-50.png?raw=true)
+
+![예약 리스트 샘플](https://user-images.githubusercontent.com/55722186/107376129-ddde5280-6b2c-11eb-935e-858b15bd9498.png)
 
 - MySQL 로 관리되는 예약 DB
-![예약 리스트 DB](https://github.com/Hyune-c/TIL/blob/master/image/2020-07-04-02-52-16.png?raw=true)
+
+![예약 리스트 DB](https://user-images.githubusercontent.com/55722186/107376207-f64e6d00-6b2c-11eb-96a9-6fb8e88cf1e6.png)
